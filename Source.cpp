@@ -63,7 +63,7 @@ int main()
 	//Characters.push_back(new APlayer());
 	for (int i = 0; i < totalCount; ++i)
 	{
-		int rndNum = ((rand() % 100)+1 / 100);
+		int rndNum = (rand() % 100)+1;
 		if (rndNum > 50 )
 		{
 			Characters.push_back(new ASlime());
@@ -83,7 +83,7 @@ int main()
 		delete Characters[i];
 		Characters[i] = nullptr;
 	}
-	Characters.clear();
+
 	return 0;
 }
 //APlayer* Player;
